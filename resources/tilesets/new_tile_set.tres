@@ -1,0 +1,115 @@
+[gd_resource type="TileSet" format=3 uid="uid://rgm43iiqom3r"]
+
+[ext_resource type="Texture2D" uid="uid://dyklfd60fq7y3" path="res://assets/environment/animated_tiles/Bushe1.png" id="1_ge3nm"]
+[ext_resource type="Texture2D" uid="uid://bw8d13jmiv6" path="res://assets/environment/animated_tiles/Bushe2.png" id="2_x0ile"]
+[ext_resource type="Texture2D" uid="uid://dydl7flflaqne" path="res://assets/environment/animated_tiles/Bushe3.png" id="3_cocig"]
+[ext_resource type="Texture2D" uid="uid://by5w7dcnutjxo" path="res://assets/environment/animated_tiles/Tree3.png" id="4_2to6k"]
+[ext_resource type="Texture2D" uid="uid://c30p55h1ek3oi" path="res://assets/environment/animated_tiles/Tree4.png" id="5_vd20p"]
+[ext_resource type="Texture2D" uid="uid://b3j5apy3hehe2" path="res://assets/environment/tilesheets/Props.png" id="6_wu1s5"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_x7wiq"]
+texture = ExtResource("1_ge3nm")
+texture_region_size = Vector2i(128, 128)
+0:0/animation_speed = 8.0
+0:0/animation_mode = 1
+0:0/animation_frame_0/duration = 1.0
+0:0/animation_frame_1/duration = 1.0
+0:0/animation_frame_2/duration = 1.0
+0:0/animation_frame_3/duration = 1.0
+0:0/animation_frame_4/duration = 1.0
+0:0/animation_frame_5/duration = 1.0
+0:0/animation_frame_6/duration = 1.0
+0:0/animation_frame_7/duration = 1.0
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_cef3w"]
+texture = ExtResource("2_x0ile")
+texture_region_size = Vector2i(128, 128)
+0:0/animation_speed = 8.0
+0:0/animation_mode = 1
+0:0/animation_frame_0/duration = 1.0
+0:0/animation_frame_1/duration = 1.0
+0:0/animation_frame_2/duration = 1.0
+0:0/animation_frame_3/duration = 1.0
+0:0/animation_frame_4/duration = 1.0
+0:0/animation_frame_5/duration = 1.0
+0:0/animation_frame_6/duration = 1.0
+0:0/animation_frame_7/duration = 1.0
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ipjqn"]
+texture = ExtResource("3_cocig")
+texture_region_size = Vector2i(128, 128)
+0:1/0 = 0
+1:1/0 = 0
+0:0/animation_speed = 8.0
+0:0/animation_mode = 1
+0:0/animation_frame_0/duration = 1.0
+0:0/animation_frame_1/duration = 1.0
+0:0/animation_frame_2/duration = 1.0
+0:0/animation_frame_3/duration = 1.0
+0:0/animation_frame_4/duration = 1.0
+0:0/animation_frame_5/duration = 1.0
+0:0/animation_frame_6/duration = 1.0
+0:0/animation_frame_7/duration = 1.0
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_5lkus"]
+texture = ExtResource("4_2to6k")
+texture_region_size = Vector2i(192, 192)
+0:0/animation_speed = 8.0
+0:0/animation_mode = 1
+0:0/animation_frame_0/duration = 1.0
+0:0/animation_frame_1/duration = 1.0
+0:0/animation_frame_2/duration = 1.0
+0:0/animation_frame_3/duration = 1.0
+0:0/animation_frame_4/duration = 1.0
+0:0/animation_frame_5/duration = 1.0
+0:0/animation_frame_6/duration = 1.0
+0:0/animation_frame_7/duration = 1.0
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(0, 64)
+0:0/0/y_sort_origin = -1
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9.6, -9.6, 9.6, -9.6, 9.6, 3.2000008, -9.6, 3.2000008)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_og705"]
+texture = ExtResource("5_vd20p")
+texture_region_size = Vector2i(192, 192)
+0:0/animation_speed = 8.0
+0:0/animation_mode = 1
+0:0/animation_frame_0/duration = 1.0
+0:0/animation_frame_1/duration = 1.0
+0:0/animation_frame_2/duration = 1.0
+0:0/animation_frame_3/duration = 1.0
+0:0/animation_frame_4/duration = 1.0
+0:0/animation_frame_5/duration = 1.0
+0:0/animation_frame_6/duration = 1.0
+0:0/animation_frame_7/duration = 1.0
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(2, 64)
+0:0/0/y_sort_origin = -5
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-9.6, -9.6, 9.6, -9.6, 9.6, 3.2000008, -9.6, 3.2000008)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_32x7i"]
+texture = ExtResource("6_wu1s5")
+texture_region_size = Vector2i(64, 64)
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+5:0/0 = 0
+6:0/0 = 0
+7:0/0 = 0
+8:0/0 = 0
+
+[resource]
+tile_size = Vector2i(32, 32)
+physics_layer_0/collision_layer = 1
+physics_layer_0/collision_mask = 0
+sources/0 = SubResource("TileSetAtlasSource_x7wiq")
+sources/1 = SubResource("TileSetAtlasSource_cef3w")
+sources/2 = SubResource("TileSetAtlasSource_ipjqn")
+sources/4 = SubResource("TileSetAtlasSource_5lkus")
+sources/5 = SubResource("TileSetAtlasSource_og705")
+sources/6 = SubResource("TileSetAtlasSource_32x7i")
