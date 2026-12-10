@@ -33,6 +33,7 @@ func calculate_states() -> void:
 	animation_tree.set("parameters/attack/TimeScale/scale",time_factor)
 	print("my new attack speed:",attack_speed)
 
+
 func movement_loop() -> void:
 	move_direction.x = int(Input.is_action_pressed("right")) - int(Input.is_action_pressed("left"))
 	move_direction.y = int(Input.is_action_pressed("down")) - int(Input.is_action_pressed("up"))
