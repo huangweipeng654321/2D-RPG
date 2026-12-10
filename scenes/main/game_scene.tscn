@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://75g13r57i0gm"]
+
+[ext_resource type="Script" uid="uid://ble5ecqhfhs04" path="res://scenes/main/game_scene.gd" id="1_rfwcf"]
+[ext_resource type="PackedScene" uid="uid://cq0fmqrlfin16" path="res://scenes/maps/map.tscn" id="2_5odut"]
+
+[node name="GameScene" type="Node2D" unique_id=78014748]
+script = ExtResource("1_rfwcf")
+
+[node name="Map" parent="." unique_id=847446484 instance=ExtResource("2_5odut")]

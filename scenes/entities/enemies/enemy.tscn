@@ -356,7 +356,7 @@ height = 62.0
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_c8ylr"]
 size = Vector2(11, 41)
 
-[node name="Enemy" type="CharacterBody2D" unique_id=123984225]
+[node name="Enemy" type="CharacterBody2D" unique_id=123984225 groups=["enemies"]]
 collision_layer = 2
 collision_mask = 2
 script = ExtResource("1_essrt")
@@ -413,3 +413,4 @@ monitorable = false
 shape = SubResource("RectangleShape2D_c8ylr")
 
 [connection signal="velocity_computed" from="NavigationAgent2D" to="." method="_on_navigation_agent_2d_velocity_computed"]
+[connection signal="area_entered" from="HitBox" to="." method="_on_hit_box_area_entered"]

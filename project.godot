@@ -11,9 +11,14 @@ config_version=5
 [application]
 
 config/name="2D-RPG"
-run/main_scene="uid://cq0fmqrlfin16"
+run/main_scene="uid://75g13r57i0gm"
 config/features=PackedStringArray("4.7", "Forward Plus")
 config/icon="res://icon.svg"
+
+[autoload]
+
+PlayerData="*uid://q4bjluqsujd2"
+LevelData="*uid://cn4fd0w5dbn3k"
 
 [display]
 
@@ -23,6 +28,7 @@ window/stretch/aspect="expand"
 [global_group]
 
 Player=""
+enemies=""
 
 [input]
 

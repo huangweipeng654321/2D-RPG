@@ -509,5 +509,8 @@ position = Vector2(904, 471)
 [node name="Enemy3" parent="Enemies" unique_id=1620186796 instance=ExtResource("12_bb6qu")]
 position = Vector2(1248, 698)
 
+[node name="Enemy4" parent="Enemies" unique_id=2080519942 instance=ExtResource("12_bb6qu")]
+position = Vector2(1266, 233)
+
 [node name="Effects" type="Node2D" parent="." unique_id=328021541]
 unique_name_in_owner = true
