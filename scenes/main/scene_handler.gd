@@ -43,5 +43,4 @@ func about_open(origin: String) -> void:
 
 
 func exit_game(origin: String) -> void:
-	# would exit the game
-	pass
+	get_tree().quit()
