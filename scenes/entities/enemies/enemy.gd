@@ -30,6 +30,10 @@ func _ready() -> void:
 
 
 func _physics_process(_delta: float) -> void:
+	if not is_instance_valid(player):
+		player = get_tree().get_first_node_in_group("Player")
+		if not is_instance_valid(player):
+			return
 	if state == State.DEAD:
 		return
 	if state == State.ATTACK:

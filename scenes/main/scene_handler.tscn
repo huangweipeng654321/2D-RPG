@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://cc86qqcd4vxi6"]
+
+[ext_resource type="Script" uid="uid://bflwxkoiuv1qi" path="res://scenes/main/scene_handler.gd" id="1_0wxda"]
+[ext_resource type="PackedScene" uid="uid://b6im2qqrpq6oj" path="res://scenes/ui/main_menu.tscn" id="2_52vtj"]
+[ext_resource type="PackedScene" uid="uid://75g13r57i0gm" path="res://scenes/main/game_scene.tscn" id="3_0wxda"]
+
+[node name="SceneHandler" type="Node" unique_id=1848469685]
+script = ExtResource("1_0wxda")
+main_menu_packed = ExtResource("2_52vtj")
+game_scene_packed = ExtResource("3_0wxda")
